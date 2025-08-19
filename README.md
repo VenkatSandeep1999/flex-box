@@ -1,0 +1,1 @@
+The Landing page project is used to setup a basic portfolio for me 
